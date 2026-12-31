@@ -130,8 +130,7 @@ function draw(){
       const a=i*.9+t*.5,r=60+(i%5)*28,px=W/2+Math.cos(a)*r,py=H*.45+Math.sin(a*1.3)*r*1.2;
       if(i%2){x.font='30px serif';x.fillText('🥂',px,py)}
       else{x.fillRect(px-20,py-23,40,46);
-        if(img){const m=Math.min(img.width,img.height);x.drawImage(img,(img.width-m)/2,(img.height-m)/2,m,m,px-17,py-20,34,34)}
-        else{x.fillStyle='#c4488a';x.fillRect(px-17,py-20,34,34);x.fillStyle='#fff'}}
+        {x.fillStyle='#c4488a';x.fillRect(px-17,py-20,34,34);x.fillStyle='#fff'}}
     }
     if(age>4)show('gal');
   }
